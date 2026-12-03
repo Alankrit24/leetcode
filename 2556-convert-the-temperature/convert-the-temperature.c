@@ -1,16 +1,9 @@
 #include <stdlib.h>
-
-/**
- * Note: The returned array must be malloced, assume caller calls free().
- */
 double* convertTemperature(double celsius, int* returnSize) {
-    // Allocate memory for 2 double values
     double* ans = (double*)malloc(2 * sizeof(double));
     
-    // Set the return array size
     *returnSize = 2;
     
-    // Calculate Kelvin and Fahrenheit
     ans[0] = celsius + 273.15;
     ans[1] = celsius * 1.80 + 32.00;
     
